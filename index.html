@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOE'S FIT AYACUCHO - Tu Mejor Versión</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="bg-gray-900 text-gray-100">
+    
+    <input type="radio" name="seccion" id="tab-inicio" checked style="display: none;">
+    <input type="radio" name="seccion" id="tab-promocion" style="display: none;">
+    <input type="radio" name="seccion" id="tab-clases" style="display: none;">
+    <input type="radio" name="seccion" id="tab-horarios" style="display: none;">
+    <input type="radio" name="seccion" id="tab-precios" style="display: none;">
+    <input type="radio" name="seccion" id="tab-contacto" style="display: none;">
+    
+    <header class="bg-gray-800 shadow-lg fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-white drop-shadow-lg">
+                    JOE'S FIT AYACUCHO
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <label for="tab-inicio" class="tab-inicio hover:text-blue-400 transition cursor-pointer">Inicio</label>
+                    <label for="tab-promocion" class="tab-promocion hover:text-blue-400 transition cursor-pointer">Promociones</label>
+                    <label for="tab-clases" class="tab-clases hover:text-blue-400 transition cursor-pointer">Clases</label>
+                    <label for="tab-horarios" class="tab-horarios hover:text-blue-400 transition cursor-pointer">Horarios</label>
+                    <label for="tab-precios" class="tab-precios hover:text-blue-400 transition cursor-pointer">Precios</label>
+                    <label for="tab-contacto" class="tab-contacto hover:text-blue-400 transition cursor-pointer">Contacto</label>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-16">
+        
+        <section id="inicio" class="h-screen flex items-end pb-20 bg-cover bg-top relative -mt-16" style="background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.8)), url('imagen/6.png');">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-lg">
+                    Transforma Tu Vida
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-white max-w-3xl mx-auto drop-shadow-lg">
+                    Supera tus límites y alcanza tus metas con los mejores entrenadores y equipamiento de última generación
+                </p>
+                <label for="tab-precios" class="inline-block bg-gradient-to-r from-red-600 to-orange-500 text-white font-bold py-4 px-8 rounded-full text-lg hover:from-red-700 hover:to-orange-600 hover:shadow-red-500/50 transition transform hover:scale-105 shadow-xl cursor-pointer">
+                    Comienza Hoy
+                </label>
+            </div>
+        </section>
+
+        <section id="promocion" class="py-8 bg-gray-900 max-h-screen overflow-hidden">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-white drop-shadow-lg">
+                    Nuestras Promociones
+                </h2>
+                <div class="flex flex-wrap justify-center gap-8">
+                    
+                    <div class="flex-1 min-w-[300px] max-w-[500px] p-4">
+                        <img src="imagen/promocion-2026.png" alt="Promoción 2026" class="w-full max-h-[60vh] object-contain rounded-lg mb-4">
+                        <div class="text-center">
+                            <a href="https://wa.me/51990414264?text=Hola,%20quiero%20información%20sobre%20la%20promoción%20de%202%20meses%20gratis" target="_blank" class="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-yellow-500 text-white font-bold py-4 px-8 rounded-full text-lg hover:from-amber-600 hover:to-yellow-600 transition transform hover:scale-105 shadow-lg shadow-yellow-500/50">
+                                💬 Inscríbete Ahora
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex-1 min-w-[300px] max-w-[500px] p-4">
+                        <img src="imagen/cyber-wow.png" alt="Cyber Wow" class="w-full max-h-[60vh] object-contain rounded-lg mb-4">
+                        <div class="text-center">
+                            <a href="https://wa.me/51990414264?text=Hola,%20me%20interesa%20el%20Cyber%20WOW%20-%208%20meses%20por%20S/250" target="_blank" class="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-yellow-500 text-white font-bold py-4 px-8 rounded-full text-lg hover:from-amber-600 hover:to-yellow-600 transition transform hover:scale-105 shadow-lg shadow-yellow-500/50">
+                                💬 Inscríbete Ahora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clases" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-16 text-blue-400">
+                    Nuestras Clases
+                </h2>
+                <div class="flex flex-wrap justify-center gap-8">
+                    
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[250px] max-w-[300px] hover:transform hover:scale-105 transition">
+                        <div class="text-5xl mb-4 text-center">🧘</div>
+                        <h3 class="text-2xl font-bold mb-4 text-green-400 text-center">Yoga</h3>
+                        <p class="text-gray-300 text-center">
+                            Encuentra tu equilibrio interior con nuestras sesiones de yoga para todos los niveles. Mejora tu flexibilidad y reduce el estrés.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[250px] max-w-[300px] hover:transform hover:scale-105 transition">
+                        <div class="text-5xl mb-4 text-center">💪</div>
+                        <h3 class="text-2xl font-bold mb-4 text-green-400 text-center">CrossFit</h3>
+                        <p class="text-gray-300 text-center">
+                            Entrenamiento funcional de alta intensidad que te ayudará a construir fuerza, resistencia y agilidad en cada sesión.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[250px] max-w-[300px] hover:transform hover:scale-105 transition">
+                        <div class="text-5xl mb-4 text-center">🚴</div>
+                        <h3 class="text-2xl font-bold mb-4 text-green-400 text-center">Spinning</h3>
+                        <p class="text-gray-300 text-center">
+                            Clases de ciclismo indoor con música motivadora. Quema calorías y mejora tu resistencia cardiovascular al máximo.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[250px] max-w-[300px] hover:transform hover:scale-105 transition">
+                        <div class="text-5xl mb-4 text-center">🏋️</div>
+                        <h3 class="text-2xl font-bold mb-4 text-green-400 text-center">Funcional</h3>
+                        <p class="text-gray-300 text-center">
+                            Movimientos naturales que mejoran tu desempeño diario. Fortalece todo tu cuerpo con ejercicios prácticos y efectivos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-16 text-blue-400">
+                    Horarios
+                </h2>
+                <div class="max-w-4xl mx-auto bg-gray-800 rounded-lg p-8">
+                    <div class="flex flex-col md:flex-row justify-between items-center mb-6 border-b border-gray-700 pb-6">
+                        <div class="text-xl font-semibold text-green-400 mb-2 md:mb-0">Lunes a Viernes</div>
+                        <div class="text-lg text-gray-300">6:00 AM - 10:00 PM</div>
+                    </div>
+                    <div class="flex flex-col md:flex-row justify-between items-center mb-6 border-b border-gray-700 pb-6">
+                        <div class="text-xl font-semibold text-green-400 mb-2 md:mb-0">Sábados</div>
+                        <div class="text-lg text-gray-300">8:00 AM - 8:00 PM</div>
+                    </div>
+                    <div class="flex flex-col md:flex-row justify-between items-center mb-6 border-b border-gray-700 pb-6">
+                        <div class="text-xl font-semibold text-green-400 mb-2 md:mb-0">Domingos</div>
+                        <div class="text-lg text-gray-300">9:00 AM - 1:00 PM</div>
+                    </div>
+                    <div class="text-center mt-8 text-gray-400">
+                        <p class="text-lg">Clases grupales disponibles durante todo el horario</p>
+                        <p class="mt-2">Entrenadores personales previa cita</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="precios" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-16 text-blue-400">
+                    Planes de Membresía
+                </h2>
+                <div class="flex flex-wrap justify-center gap-8">
+                    
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[280px] max-w-[350px] border-2 border-gray-700 hover:border-blue-500 transition">
+                        <h3 class="text-2xl font-bold mb-4 text-center text-blue-400">Básico</h3>
+                        <div class="text-center mb-6">
+                            <span class="text-5xl font-bold text-white">S/70</span>
+                            <span class="text-gray-400">/mes</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Acceso al área de máquinas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Vestidores y duchas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">2 clases grupales al mes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Wi-Fi gratuito</span>
+                            </li>
+                        </ul>
+                        <label for="tab-contacto" class="block text-center bg-blue-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-blue-700 transition cursor-pointer">
+                            Elegir Plan
+                        </label>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-blue-900 to-blue-800 rounded-lg p-8 flex-1 min-w-[280px] max-w-[350px] border-2 border-blue-400 transform scale-105 shadow-2xl">
+                        <div class="text-center mb-2">
+                            <span class="bg-green-500 text-white text-sm font-bold py-1 px-4 rounded-full">Popular</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-center text-blue-200">Premium</h3>
+                        <div class="text-center mb-6">
+                            <span class="text-5xl font-bold text-white">S/120</span>
+                            <span class="text-blue-200">/mes</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-white">Todo lo del plan Básico</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-white">Clases grupales ilimitadas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-white">Zona de CrossFit</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-white">Evaluación física mensual</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-white">Descuento en suplementos</span>
+                            </li>
+                        </ul>
+                        <label for="tab-contacto" class="block text-center bg-green-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-600 transition cursor-pointer">
+                            Elegir Plan
+                        </label>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-lg p-8 flex-1 min-w-[280px] max-w-[350px] border-2 border-gray-700 hover:border-green-500 transition">
+                        <h3 class="text-2xl font-bold mb-4 text-center text-green-400">VIP</h3>
+                        <div class="text-center mb-6">
+                            <span class="text-5xl font-bold text-white">S/180</span>
+                            <span class="text-gray-400">/mes</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Todo lo del plan Premium</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Entrenador personal 2x semana</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Plan nutricional personalizado</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Acceso 24/7</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Spa y sauna incluidos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-400 mr-2">✓</span>
+                                <span class="text-gray-300">Invita a un amigo gratis</span>
+                            </li>
+                        </ul>
+                        <label for="tab-contacto" class="block text-center bg-green-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-700 transition cursor-pointer">
+                            Elegir Plan
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-16 text-blue-400">
+                    Contacto
+                </h2>
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex flex-wrap justify-center gap-8">
+                        
+                        <div class="bg-gray-800 rounded-lg p-8 flex-1 min-w-[250px] text-center">
+                            <div class="text-4xl mb-4">📍</div>
+                            <h3 class="text-xl font-bold mb-2 text-green-400">Dirección</h3>
+                            <p class="text-gray-300">Av. Mariscal Cáceres 752</p>
+                            <p class="text-gray-300">Ref. Caja Huancayo Magdalena</p>
+                        </div>
+
+                        <div class="bg-gray-800 rounded-lg p-8 flex-1 min-w-[250px] text-center">
+                            <div class="text-4xl mb-4">📞</div>
+                            <h3 class="text-xl font-bold mb-2 text-green-400">Teléfono</h3>
+                            <p class="text-gray-300">990 414 264</p>
+                            <p class="text-gray-300">918 708 059</p>
+                        </div>
+
+                        <div class="bg-gray-800 rounded-lg p-8 flex-1 min-w-[250px] text-center">
+                            <div class="text-4xl mb-4">✉️</div>
+                            <h3 class="text-xl font-bold mb-2 text-green-400">Email</h3>
+                            <p class="text-gray-300">info@joesfitayacucho.com</p>
+                            <p class="text-gray-300">soporte@joesfitayacucho.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 py-8 border-t border-gray-700">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 text-gray-400">
+                    &copy; 2025 JOE'S FIT AYACUCHO. Todos los derechos reservados.
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-3xl hover:text-blue-400 transition">📘</a>
+                    <a href="#" class="text-3xl hover:text-pink-400 transition">📷</a>
+                    <a href="#" class="text-3xl hover:text-blue-300 transition">🐦</a>
+                    <a href="#" class="text-3xl hover:text-red-400 transition">▶️</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

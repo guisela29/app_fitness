@@ -1,0 +1,56 @@
+main section {
+    display: none !important;
+}
+
+#tab-inicio:checked ~ main #inicio {
+    display: flex !important;
+}
+
+#tab-clases:checked ~ main #clases {
+    display: block !important;
+}
+
+#tab-horarios:checked ~ main #horarios {
+    display: block !important;
+}
+
+#tab-precios:checked ~ main #precios {
+    display: block !important;
+}
+
+#tab-contacto:checked ~ main #contacto {
+    display: block !important;
+}
+
+#tab-promocion:checked ~ main #promocion {
+    display: block !important;
+}
+
+#tab-clases:checked ~ main #clases,
+#tab-horarios:checked ~ main #horarios,
+#tab-precios:checked ~ main #precios,
+#tab-contacto:checked ~ main #contacto,
+#tab-promocion:checked ~ main #promocion {
+    min-height: 100vh;
+}
+
+#tab-inicio:checked ~ header .tab-inicio,
+#tab-clases:checked ~ header .tab-clases,
+#tab-horarios:checked ~ header .tab-horarios,
+#tab-precios:checked ~ header .tab-precios,
+#tab-contacto:checked ~ header .tab-contacto,
+#tab-promocion:checked ~ header .tab-promocion {
+    color: #60a5fa;
+}
+
+#tab-inicio:checked ~ footer,
+#tab-clases:checked ~ footer,
+#tab-horarios:checked ~ footer,
+#tab-precios:checked ~ footer,
+#tab-contacto:checked ~ footer {
+    display: block;
+}
+
+footer {
+    display: none;
+}
